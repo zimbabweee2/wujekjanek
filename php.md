@@ -1,3 +1,4 @@
+```php
 <?php
 echo '" "';
 echo "</br>";
@@ -53,5 +54,6 @@ echo "<pre>";
 print_r($tab);
 print_r($tab_assoc);
 echo "/<pre>";
+```
 
 ?>
